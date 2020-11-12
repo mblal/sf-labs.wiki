@@ -59,7 +59,8 @@ By setting this mode, the 127.0.0.1 within the container is directly bound to 12
 So from inside the container, a query towards 127.0.0.1 on 9000 port goes towards Xdebug server on the host machine.
 
 To test, type 
-* **telnet 127.0.0.1 9000 **
+* telnet 127.0.0.1 9000
+
 from inside the container, and you will see the connection established.
 
 In joy it.

@@ -25,7 +25,8 @@ So, now lets discuss the xdebug architecture for a littre time (we won’t linge
 
 ![Xdebug architecture.](https://drive.google.com/file/d/1b7Ua1ouTCVNWV7tIPyGRBv2y2dMdgQbm/view)
 
-**For more information about dbgp specification please go here :** 
+**For more information about dbgp specification please go here :**
+
 https://xdebug.org/docs/dbgp
 https://en.wikipedia.org/wiki/DBGp
 

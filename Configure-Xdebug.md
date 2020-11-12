@@ -49,7 +49,7 @@ The steps below show you how to roll this configuration.
 
 3- Allow xdebug to go out from inside container to the host
 
-to be able to go from inside the container to host machine, in this case to let the dbgp client (xdebug) connect to the dbgp server (created by PHPStorm) we are called to deal with the network, the docker network mode that can satifify this need is “host”
+to be able to go from inside the container to host machine, in this case to let the dbgp client (xdebug) connect to the dbgp server (created by PHPStorm) we are called to deal with the network, the docker network mode that can satisfy this need is “host”
 
 * https://docs.docker.com/network/network-tutorial-host/
 * https://docs.docker.com/compose/compose-file/#network_mode

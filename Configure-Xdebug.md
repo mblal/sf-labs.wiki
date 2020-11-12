@@ -30,7 +30,7 @@ So, now lets discuss the xdebug architecture for a littre time (we won’t linge
 * https://xdebug.org/docs/dbgp
 * https://en.wikipedia.org/wiki/DBGp
 
-The idea here is to activate xdebug within the container and continue debugging your code edited by phpStorm editor hold on you host machine.
+The idea here is to activate xdebug within the container and continue debugging your code edited by phpStorm editor hold in your host machine.
 
 In the other hand xdebug which is a dbgp client should be able to communicate with dbgp server (create and linked with PHPStorm IDE) hold in your host.
 

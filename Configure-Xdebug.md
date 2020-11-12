@@ -21,4 +21,4 @@ Additionnal information
 Iam debugging a symfony application (5.1.8)
 
 So, now lets discuss the xdebug architecture for a littre time (we won’t linger for any longer)
-![](https://drive.google.com/file/d/1b7Ua1ouTCVNWV7tIPyGRBv2y2dMdgQbm/view)
+![Xdebug architecture.](https://drive.google.com/file/d/1b7Ua1ouTCVNWV7tIPyGRBv2y2dMdgQbm/view)

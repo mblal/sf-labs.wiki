@@ -27,8 +27,8 @@ So, now lets discuss the xdebug architecture for a littre time (we won’t linge
 
 **For more information about dbgp specification please go here :**
 
-https://xdebug.org/docs/dbgp
-https://en.wikipedia.org/wiki/DBGp
+* https://xdebug.org/docs/dbgp
+* https://en.wikipedia.org/wiki/DBGp
 
 The idea here is to activate xdebug within the container and continue debugging your code edited by phpStorm editor hold on you host machine.
 
@@ -40,19 +40,19 @@ The steps below show you how to roll this configuration.
 
 1- Once apache-php is Ok, install and activate xdebug within your container:
 
-https://github.com/mblal/sf-labs/blob/master/IT/docker-files/docker-file-web.yaml
-https://github.com/mblal/sf-labs/blob/master/IT/templates/xdebug.ini
+* https://github.com/mblal/sf-labs/blob/master/IT/docker-files/docker-file-web.yaml
+* https://github.com/mblal/sf-labs/blob/master/IT/templates/xdebug.ini
  
 2- Configure PhpStorm (tell him how to create dbgp server and set ide key)
 
-https://blog.eleven-labs.com/fr/debug-run-phpunit-tests-using-docker-remote-interpreters-with-phpstorm/
+* https://blog.eleven-labs.com/fr/debug-run-phpunit-tests-using-docker-remote-interpreters-with-phpstorm/
 
 3- Allow xdebug to go out from inside container to the host
 
 to be able to go from inside the container to host machine, in this case to let the dbgp client (xdebug) connect to the dbgp server (created by PHPStorm) we are called to deal with the network, the docker network mode that can satifify this need is “host”
 
-https://docs.docker.com/network/network-tutorial-host/
-https://docs.docker.com/compose/compose-file/#network_mode
+* https://docs.docker.com/network/network-tutorial-host/
+* https://docs.docker.com/compose/compose-file/#network_mode
 
 By setting this mode, the 127.0.0.1 within the container is directly bound to 127.0.0.1 (host and container share the same network namespace).
 
